@@ -1,6 +1,8 @@
-# 🦐🧠 COGITO-Swarm v4.1
+# 🦐🧠 COGITO-Swarm v5.31
 
 **A multi-bot system that thinks proactively, collaborates cheaply, and isn't allowed to lie.**
+
+**🆕 v5.31 (2026-11-24): L1 憲法、五級證據標籤、任務四象限、沉默紀律、Bot 生命週期。**
 Integrated from COGITO v4 (proactive thinking) + Shrimp-OS v6 (multi-bot collaboration).
 
 **🛡️ v1.5 (2026-07-07): Circuit Breaker + Echo Guard + 停火鐵律** — 3次失敗熔斷5分鐘、純bot訊息不過閘、🤐永久沉默、9條群組通訊鐵律。合併自 SS #1029（小爆蝦 v4）× SS #1030-1034（小荷 v1.5）。
